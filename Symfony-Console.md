@@ -1,0 +1,3 @@
+# Useful commands
+
+- debug:router
