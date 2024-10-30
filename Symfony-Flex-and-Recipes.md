@@ -7,3 +7,5 @@ E.g. basic core of symfony comes from the package symfony/framework-bundle, that
 To see all recipes in repo, check `composer recipes`
 
 they work via a manifest.json
+
+Symfony Flex is a Composer plugin that adds aliases for common packages and supports recipes, which are sets of configuration and setup files that get added to your project when you install new packages.
