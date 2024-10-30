@@ -1,4 +1,4 @@
-dirs structure:
+# dirs structure:
 
 - config: holds configurations
 - src: contains php code
@@ -11,7 +11,7 @@ dirs structure:
   - log
 
 
-Src folder  
+# Src folder  
 namespace for src folder: App\ -> defined inside composer.json
 What does contains: 
  - Controller folder
