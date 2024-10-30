@@ -1,0 +1,1 @@
+controller method in symfony returns \Symfony\Component\HttpFoundation\Response objects
