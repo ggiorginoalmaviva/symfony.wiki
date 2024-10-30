@@ -11,7 +11,7 @@ dirs structure:
   - log
 
 
-Src folder
+Src folder  
 namespace for src folder: App\ -> defined inside composer.json
 What does contains: 
  - Controller folder
