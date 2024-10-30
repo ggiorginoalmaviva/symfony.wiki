@@ -16,4 +16,8 @@ namespace for src folder: App\ -> defined inside composer.json
 
 What does contains: 
  - Controller folder
- - 
+
+# config
+## packages
+Contains all yaml files for the configuration of packages
+## routes
